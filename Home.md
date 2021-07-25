@@ -29,12 +29,12 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 3. 如果尝试管理整个应用的生命周期，可以使用ProcessLifeCycleOwner
 
 **Reference**: 
-1）[Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/lifecycle?hl=zh-cn)
-2）[使用LifeCycle解耦页面与组件](https://juejin.cn/post/6987586341684920328)
+1）[Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/lifecycle?hl=zh-cn)；
+2）[使用LifeCycle解耦页面与组件](https://juejin.cn/post/6987586341684920328)；
 
 ## **ViewModel**
 
 
 **Reference**:
-1) [Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/viewmodel?hl=zh-cn)
-2）[ViewModel 的职能边界](https://juejin.cn/post/6844904100493017095)
+1) [Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/viewmodel?hl=zh-cn)；
+2）[ViewModel 的职能边界](https://juejin.cn/post/6844904100493017095)；
