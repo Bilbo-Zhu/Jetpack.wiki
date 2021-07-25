@@ -19,6 +19,7 @@ Welcome to the Jetpack wiki!
     }
 }
 `
+``myLifecycleOwner.getLifecycle().addObserver(MyObserver())``
 
 * **LifeCycle可以跟踪哪些生命周期变化**：
 ![](https://github.com/CaptainsZhu/Jetpack/blob/main/lifeCycle_event_status.png)
