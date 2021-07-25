@@ -4,6 +4,23 @@ Welcome to the Jetpack wiki!
 
 * **LifeCycle是什么**：是一个类，用于存储有关组件（如 Activity 或 Fragment）的生命周期状态的信息，并允许其他对象观察此状态。
 
+* **怎么使用LifeCycle**:
+需要被观察的组件实现LifeCycleObserver接口，同时注册到被观察者列表， 如下：
+`class MyObserver : LifecycleObserver {
+
+    @OnLifecycleEvent(Lifecycle.Event.ON_RESUME)
+    fun connectListener() {
+        ...
+    }
+
+    @OnLifecycleEvent(Lifecycle.Event.ON_PAUSE)
+    fun disconnectListener() {
+        ...
+    }
+}
+
+myLifecycleOwner.getLifecycle().addObserver(MyObserver())`
+
 * **LifeCycle可以跟踪哪些生命周期变化**：
 ![](https://github.com/CaptainsZhu/Jetpack/blob/main/lifeCycle_event_status.png)
 
