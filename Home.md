@@ -6,7 +6,7 @@ Welcome to the Jetpack wiki!
 
 * **怎么使用LifeCycle**:
 需要被观察的组件实现LifeCycleObserver接口，同时注册到被观察者列表， 如下：
-`class MyObserver : LifecycleObserver {
+``class MyObserver : LifecycleObserver {
 
     @OnLifecycleEvent(Lifecycle.Event.ON_RESUME)
     fun connectListener() {
@@ -17,8 +17,7 @@ Welcome to the Jetpack wiki!
     fun disconnectListener() {
         ...
     }
-}
-`
+}``
 ``myLifecycleOwner.getLifecycle().addObserver(MyObserver())``
 
 * **LifeCycle可以跟踪哪些生命周期变化**：
