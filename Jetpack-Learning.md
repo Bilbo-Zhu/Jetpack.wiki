@@ -4,7 +4,8 @@ Welcome to the Jetpack wiki!
 * **LifeCycle是什么**：是一个类，用于存储有关组件（如 Activity 或 Fragment）的生命周期状态的信息，并允许其他对象观察此状态。
 
 * **LifeCycle可以跟踪哪些生命周期变化**：
-`public enum Event {
+`
+public enum Event {
         /**
          * Constant for onCreate event of the {@link LifecycleOwner}.
          */
@@ -33,7 +34,8 @@ Welcome to the Jetpack wiki!
          * An {@link Event Event} constant that can be used to match all events.
          */
         ON_ANY
-    }`
+    }
+`
 
 Reference: 
 1）. [Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/lifecycle?hl=zh-cn)
