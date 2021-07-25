@@ -7,8 +7,12 @@ Welcome to the Jetpack wiki!
 * **LifeCycle可以跟踪哪些生命周期变化**：
 ![](https://github.com/CaptainsZhu/Jetpack/blob/main/lifeCycle_event_status.png)
 
+* 注意：
+1. 原生的Activity和Fragment已经继承了LifeCycleOwner接口
+2. LifeCycle跟踪的生命周期还不够全，个人更建议自定义生命周期管理接口
+
 Reference: 
-1）. [Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/lifecycle?hl=zh-cn)
-2）. [使用LifeCycle解耦页面与组件](https://juejin.cn/post/6987586341684920328)
+1）[Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/lifecycle?hl=zh-cn)
+2）[使用LifeCycle解耦页面与组件](https://juejin.cn/post/6987586341684920328)
 
 
