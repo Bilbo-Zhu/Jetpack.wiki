@@ -10,6 +10,7 @@ Welcome to the Jetpack wiki!
 * **注意**：
 1. 原生的Activity和Fragment已经继承了LifeCycleOwner接口
 2. LifeCycle跟踪的生命周期还不够全，个人更建议自定义生命周期管理接口
+3. 如果尝试管理整个应用的生命周期，可以使用ProcessLifeCycleOwner
 
 **Reference**: 
 1）[Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/lifecycle?hl=zh-cn)
