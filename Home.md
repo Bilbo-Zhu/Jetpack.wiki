@@ -39,6 +39,7 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 * **ViewModel特点**：具有感知Activity和Fragment生命周期的特点。基于这个特点，同时ViewModel可以避免内存泄漏
 
 * **ViewModel生命周期**：
+![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/viewmodel-lifecycle.png)
 
 * **ViewModel解决什么问题**：
 1）ViewModel可以在界面因为系统发生变化重建时候依然可以保存数据，
