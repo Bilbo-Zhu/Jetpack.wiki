@@ -36,8 +36,13 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 
 * **ViewModel什么**：ViewModel用于为Activity和Fragment准备UI数据
 
-* **ViewModel特点**：具有感知Activity和Fragment生命周期的特点，基于这个特点，ViewModel可以在界面因为系统发生变化重建时候依然可以保存数据。同时ViewModel可以避免内存泄漏
+* **ViewModel特点**：具有感知Activity和Fragment生命周期的特点。基于这个特点，同时ViewModel可以避免内存泄漏
 
+* **ViewModel生命周期**：
+
+* **ViewModel解决什么问题**：
+1）ViewModel可以在界面因为系统发生变化重建时候依然可以保存数据，
+2）ViewModel可以避免内存泄漏
 
 
 **Reference**:
