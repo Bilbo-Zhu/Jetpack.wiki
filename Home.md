@@ -42,9 +42,26 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 ![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/viewmodel-lifecycle.png)
 
 * **ViewModel解决什么问题**：
-1）ViewModel可以在界面因为系统发生变化重建时候依然可以保存数据，
-2）ViewModel可以避免内存泄漏
+1. ViewModel可以在界面因为系统发生变化重建时候依然可以保存数据;
+2. ViewModel可以避免内存泄漏
 
+* **ViewModel使用**：
+1. 不带参数：
+`
+   val model: MyViewModel by viewModels()
+   或者
+   ViewModelProvider(this).get(ViewModel::class.java)
+`
+2. 带参数：
+`
+   ViewModelProvider(this, ViewModelFactory()).get(ViewModel::class.java)
+`
+3. Fragment之间共享
+`
+   ViewModelProvider(requireActivity(), SharedViewModelFactory()).get(ViewModel::class.java)
+   或者
+   private val model: SharedViewModel by activityViewModels()
+`
 
 **Reference**:
 1) [Jetpack官方中文文档](https://developer.android.com/topic/libraries/architecture/viewmodel?hl=zh-cn)；
