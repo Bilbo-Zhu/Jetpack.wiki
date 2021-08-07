@@ -68,3 +68,10 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 2）[ViewModel 的职能边界](https://juejin.cn/post/6844904100493017095)；
 3) [ViewModel使用以及源码解析](https://juejin.cn/post/6915012483421831175)；
 4）[ViewModel基本使用以及封装](https://juejin.cn/post/6962921719522656287)
+
+## **LiveData**
+
+
+## **DataBinding**
+
+
