@@ -112,6 +112,14 @@ val listItemBinding = ListItemBinding.inflate(layoutInflater, viewGroup, false)
     val listItemBinding = DataBindingUtil.inflate(layoutInflater, R.layout.list_item, viewGroup, false)
 `
 
+4. 事件处理：
+> 方法引用：
+`
+android:onClick="@{handlers::onClickFriend}"
+` 
+
+> 监听绑定：android:onCheckedChanged="@{(cb, isChecked) -> presenter.completeChanged(task, isChecked)}"
+
 **Reference**:
 1) [Jetpack官方中文文档](https://developer.android.com/topic/libraries/data-binding/expressions?hl=zh-cn)；
 2）[DataBinding最全使用说明](https://juejin.cn/post/6844903549223059463)
