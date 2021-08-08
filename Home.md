@@ -120,6 +120,19 @@ android:onClick="@{handlers::onClickFriend}"
 
 > 监听绑定：android:onCheckedChanged="@{(cb, isChecked) -> presenter.completeChanged(task, isChecked)}"
 
+5. 可观察字段使用：
+> 常用可观察字段（已经满足日常的开发使用）：
+ObservableBoolean
+ObservableByte
+ObservableChar
+ObservableShort
+ObservableInt
+ObservableLong
+ObservableFloat
+ObservableDouble
+ObservableParcelable
+ObservableFeild
+
 **Reference**:
 1) [Jetpack官方中文文档](https://developer.android.com/topic/libraries/data-binding/expressions?hl=zh-cn)；
 2）[DataBinding最全使用说明](https://juejin.cn/post/6844903549223059463)
