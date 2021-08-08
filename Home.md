@@ -21,7 +21,7 @@ class MyObserver : LifecycleObserver {
 myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 
 * **LifeCycle可以跟踪哪些生命周期变化**：
-![](https://github.com/CaptainsZhu/Jetpack/blob/main/lifeCycle_event_status.png)
+![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/pic/lifeCycle_event_status.png)
 
 * **注意**：
 1. 原生的Activity和Fragment已经继承了LifeCycleOwner接口
@@ -39,7 +39,7 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 * **ViewModel特点**：具有感知Activity和Fragment生命周期的特点。基于这个特点，同时ViewModel可以避免内存泄漏
 
 * **ViewModel生命周期**：
-![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/viewmodel-lifecycle.png)
+![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/pic/viewmodel-lifecycle.png)
 
 * **ViewModel解决什么问题**：
 1. ViewModel可以在界面因为系统发生变化重建时候依然可以保存数据;
@@ -88,7 +88,7 @@ myLifecycleOwner.getLifecycle().addObserver(MyObserver())
 
 2. 布局：
 
-![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/xml.png)
+![](https://github.com/Bilbo-Zhu/Jetpack/blob/main/pic/xml.png)
 
 >1).layout:布局根节点必须是<layout> . 同时layout只能包含一个View标签. 不能直接包含<merge>;
 >2).data:<data>标签的内容即DataBinding的数据. data标签只能存在一个;
